@@ -1,14 +1,16 @@
-repositories{
-   jcenter()
-   maven { url 'https://jitpack.io' }
+repositories {
+    jcenter()
+    maven { url 'https://jitpack.io' }
+    google()
+}
 
-  dependencies {
-	    implementation 'com.github.neal-zhong:USBCamera:af6489501c'
-	}
- android {
+dependencies {
+    implementation 'com.github.Liuguihong:AndroidUVCCamera:1.0.0'
+}
+
+android {
     packagingOptions {
       exclude 'META-INF/NOTICE'
       exclude 'META-INF/LICENSE'
     }
- }
 }
